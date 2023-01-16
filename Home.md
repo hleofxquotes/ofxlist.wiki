@@ -13,11 +13,6 @@ BUYMF,2022/06/11,VTI,35.00,191.19,-6691.65
 SELLMF,2022/05/08,VOO,-12.00,351.34,4216.08
 ```
 
-# Prerequisites
-
-* Require Python 3
-* and installation of some additional packages ([https://github.com/hleofxquotes/ofxlist/blob/main/requirements.txt](https://github.com/hleofxquotes/ofxlist/blob/main/requirements.txt))
-
 # Installation
 
 To obtain the code, you can either 
@@ -35,3 +30,25 @@ Receiving objects: 100% (47/47), 25.12 KiB | 12.56 MiB/s, done.
 Resolving deltas: 100% (13/13), done.
 ```
 
+# Prerequisites
+
+* Require Python 3. You can download the "Stable Version" of Python 3 here: https://www.python.org/downloads/windows/
+* and installation of some additional packages ([https://github.com/hleofxquotes/ofxlist/blob/main/requirements.txt](https://github.com/hleofxquotes/ofxlist/blob/main/requirements.txt)). I recommend create a virtual env to keep Python packages related to this project separated from your normal Python env.
+
+See also: https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/
+```
+$ cd ofxlist
+# windows
+py -m venv venv
+# then activate
+.\venv\Scripts\activate
+
+# linux
+$ python -m venv venv
+$ source venv/bin/activate
+```
+
+### Install the required packages
+```
+pip install -r requirements.txt
+```
