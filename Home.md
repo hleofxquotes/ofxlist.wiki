@@ -21,5 +21,17 @@ SELLMF,2022/05/08,VOO,-12.00,351.34,4216.08
 # Installation
 
 To obtain the code, you can either 
-* Download a zip file
+* Download a zip file. From https://github.com/hleofxquotes/ofxlist, click on the green Code button, choose "Download zip" 
+![image](https://user-images.githubusercontent.com/3376024/212760451-8116280a-e2d9-488a-8abd-954e93c8df31.png)
 * Or use git clone the repository
+```
+$ git clone https://github.com/hleofxquotes/ofxlist.git
+Cloning into 'ofxlist'...
+remote: Enumerating objects: 47, done.
+remote: Counting objects: 100% (47/47), done.
+remote: Compressing objects: 100% (40/40), done.
+remote: Total 47 (delta 13), reused 26 (delta 3), pack-reused 0
+Receiving objects: 100% (47/47), 25.12 KiB | 12.56 MiB/s, done.
+Resolving deltas: 100% (13/13), done.
+```
+
