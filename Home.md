@@ -52,3 +52,24 @@ $ source venv/bin/activate
 ```
 pip install -r requirements.txt
 ```
+
+### Sanity check
+
+Test python version
+```
+(venv) PS C:\Users\hle\PycharmProjects\ofxlist> python --version
+Python 3.11.1
+```
+
+Test that you have the required packages installed. You should see no error
+```
+(venv) PS C:\Users\hle\PycharmProjects\ofxlist> python -c 'import ofxtools'
+```
+If the required packages are not install, you will see something like this
+```
+(venv) PS C:\Users\hle\PycharmProjects\ofxlist> python -c 'import ofxtools'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'ofxtools'
+```
+
