@@ -73,3 +73,15 @@ Traceback (most recent call last):
 ModuleNotFoundError: No module named 'ofxtools'
 ```
 
+# Genarate ofx file using sample input
+```
+(venv) PS C:\Users\hle\PycharmProjects\ofxlist> python src/invtranlist.py --input data/example1.csv --output example1.ofx --acctid 987654321        
+# sys.argv=['src/invtranlist.py', '--input', 'data/example1.csv', '--output', 'example1.ofx', '--acctid', '987654321']
+# Reading input from file=data/example1.csv
+# Writing output to file=example1.ofx
+```
+
+You should be able to import example1.ofx into a test mny file and see that there are 4 transactions. 
+You can also examine the generated example1.ofx using a text editor. No change will be made to your mny file until you import that generated OFX file.
+
+
