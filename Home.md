@@ -6,11 +6,11 @@ This tool can read a CSV file and generating OFX file for the following 4 types 
 
 Example of input CSV
 ```
-txn_type,trade_date,symbol,units,unitprice,total
-BUYSTOCK,2022/08/25,TSLA,100.00,50.00,-5000.00
-SELLSTOCK,2022/07/12,AAPL,-10.00,129.93,1299.30
-BUYMF,2022/06/11,VTI,35.00,191.19,-6691.65
-SELLMF,2022/05/08,VOO,-12.00,351.34,4216.08
+txn_type,trade_date,symbol,units,unitprice,total,memo
+BUYSTOCK,2022/08/25,TSLA,100.00,50.00,-5000.00,Buy Tesla stock
+SELLSTOCK,2022/07/12,AAPL,-10.00,129.93,1299.30,Sell Apple stock
+BUYMF,2022/06/11,VTI,35.00,191.19,-6691.65,Buy VTI mutual fund
+SELLMF,2022/05/08,VOO,-12.00,351.34,4216.08,Sell VOO mutual fund
 ```
 
 # Installation
