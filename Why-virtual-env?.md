@@ -1,4 +1,4 @@
-A python script/tools needs 2 things:
+A python script/tool needs 2 things:
 1. a python interpreter 
 1. and required packages (other helper scripts)
 
