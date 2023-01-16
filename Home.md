@@ -33,7 +33,7 @@ Resolving deltas: 100% (13/13), done.
 # Prerequisites
 
 * Require Python 3. You can download the "Stable Version" of Python 3 here: https://www.python.org/downloads/windows/
-* and installation of some additional packages ([https://github.com/hleofxquotes/ofxlist/blob/main/requirements.txt](https://github.com/hleofxquotes/ofxlist/blob/main/requirements.txt)). I recommend create a virtual env to keep Python packages related to this project separated from your normal Python env.
+* and installation of some additional packages ([https://github.com/hleofxquotes/ofxlist/blob/main/requirements.txt](https://github.com/hleofxquotes/ofxlist/blob/main/requirements.txt)). I recommend create a virtual env to keep Python packages related to this project separated from your normal Python env. (see also: https://github.com/hleofxquotes/ofxlist/wiki/Why-virtual-env%3F)
 
 See also: https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/
 ```
