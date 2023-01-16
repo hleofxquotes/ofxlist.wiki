@@ -4,7 +4,7 @@ A python script/tool needs 2 things:
 
 There are now 2 Python interpreter (python 2 and python 3)
 
-Let's say my tool requires python3 and a bunch of required packages such as "requests" for it work. I could insist that you must install Python3 and all required packages.
+Let's say my tool requires python3 and a bunch of required packages such as "requests" for it work. I could insist that you must install Python3 and all required packages into your existing Python setup.
 
 The problem with that: existing users that currently use Python 2 might not appreciate that (switching their interpreter from python2 to python3))
 and the additional packages might also cause conflict issues. Users might currently use package 'request' of version 1.2.3 and now I am insisting that they need to install request version 4.5.6. Not cool.
