@@ -15,3 +15,5 @@ That is nice but it requires some additional setup. Namedly,
 * create the virtual env (once)
 * for each new CMD, run activate to activate the virtual env
 * optionally, run deacative to disable the virtual env usage
+
+See also: https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/
