@@ -66,7 +66,7 @@ Test that you have the required packages installed. You should see no error
 ```
 If the required packages are not install, you will see something like this
 ```
-(venv) PS C:\Users\hle\PycharmProjects\ofxlist> python -c 'import ofxtools'
+(venv) PS C:\Users\hle\PycharmProjects\ofxlist> python -c "import ofxtools"
 Traceback (most recent call last):
   File "<string>", line 1, in <module>
 ModuleNotFoundError: No module named 'ofxtools'
