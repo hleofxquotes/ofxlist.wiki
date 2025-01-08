@@ -92,6 +92,39 @@ To pretty-print the OFX output, add argument '-p'. For example, note the '-p' ar
 # Writing output to file=example1.ofx
 ```
 
+## Argument can be set in invtranlist.ini
+For example
+```
+[invtranlist]
+# input CSV filename
+input: ./data/my-input.csv
 
+# to-be-generated OFX filename
+output: my-output.ofx
+
+date_string_format: %%d/%%m/%%Y
+
+# trnuid:
+
+# brokerid:
+
+# account ID
+acctid: 123456789
+
+# pretty print the output
+pretty_print:
+```
+
+Then you can just run
+```
+python src\invtranlist.py
+OR
+python src/invtranlist.py
+```
+
+Sample bat file
+```
+cd "C:\Users\xyz\Downloads\ofxlist-main" && call .\venv\Scripts\activate && python src/invtranlist.py
+```
 
 
